@@ -35,6 +35,8 @@ price peaks near **80,000 at a volume around 20,000** — a smaller order would 
 
 ## Round 2 — three multiplicative pillars
 
+**Code:** [`round2_pillar_allocation.py`](round2_pillar_allocation.py)
+
 **The puzzle.** Split a 50,000 budget as percentages across Research, Scale and Speed.
 
 $$\text{PnL} = \text{Research}(x) \times \text{Scale}(y) \times \text{HitRate}(\text{rank}(z)) - 50{,}000$$
@@ -73,6 +75,8 @@ Allocating 1% placed me at rank 4,179 and collected 0.12, near the floor of that
 ---
 
 ## Round 3 — the bidding game
+
+**Code:** [`round3_bidding_game.ipynb`](round3_bidding_game.ipynb)
 
 **The puzzle.** Submit two bids $b_1 < b_2$. Each counterparty draws a reserve uniformly from
 {670, 675, …, 920}. Reserves below $b_1$ trade at $b_1$; those between trade at $b_2$ — but at
@@ -142,6 +146,8 @@ range, so the final number did not come from the model that was built.
 
 ## Round 4 — the option portfolio
 
+**Code:** [`round4_option_portfolio.ipynb`](round4_option_portfolio.ipynb)
+
 **Scored 72,278, rank 178 — the best single-round rank of the competition, on either track.**
 
 <p align="center"><img src="../assets/manual_r4_result.png" width="72%" alt="Round 4 result"></p>
@@ -192,6 +198,8 @@ short.
 ---
 
 ## Round 5 — news-driven allocation
+
+**Code:** [`round5_news_allocation_cvxpy.ipynb`](round5_news_allocation_cvxpy.ipynb)
 
 **Scored 82,623, rank 538 — the largest single manual contribution of the competition.**
 
